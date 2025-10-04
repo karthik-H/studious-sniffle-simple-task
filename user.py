@@ -10,6 +10,7 @@ def create_item(name):
     item = {"id": next_id, "name": name}
     items.append(item)
     next_id += 1
+    next_id += 2
     return item
 
 
