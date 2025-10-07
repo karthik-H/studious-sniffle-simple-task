@@ -7,9 +7,11 @@ next_id = 1
 
 def create_item(name):
     global next_id
+    if not isinstance(name, str) or name.strip() == '':
+        raise Exception("Item name must be non-empty and not whitespace only")
     item = {"id": next_id, "name": name}
     items.append(item)
-    next_id += 2
+    next_id += 1
     return item
 
 
